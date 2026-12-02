@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compiles the app's non-WinForms Windows code with the plain SDK so it can be checked on any OS.
+       Not part of the shipped build; the real app is src/DockSleep. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NoWarn>CA1416</NoWarn>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\DockSleep\Interop\*.cs" />
+    <Compile Include="..\..\src\DockSleep\AppSettings.cs" />
+    <Compile Include="..\..\src\DockSleep\Log.cs" />
+    <Compile Include="..\..\src\DockSleep\StartupRegistration.cs" />
+    <ProjectReference Include="..\..\src\DockSleep.Core\DockSleep.Core.csproj" />
+  </ItemGroup>
+</Project>
