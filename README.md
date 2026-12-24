@@ -89,3 +89,7 @@ tests/InteropCompileCheck      Compiles the interop code on any OS
   Modern Standby laptop awake. Turn on the hibernate fallback if that happens to you.
 * **Monitor-only rule:** if you sometimes use a portable USB-C monitor away from the dock, switch the rule to
   *External monitor and power*.
+
+## License
+
+Copyright © 2026 Michael Strasser. All rights reserved. The source code is published for viewing only: it may not be used, copied, modified, hosted or redistributed without written permission. See [LICENSE](LICENSE).
